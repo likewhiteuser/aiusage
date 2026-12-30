@@ -1,3 +1,5 @@
+> Fork note: This is a fork of mikeckennedy/aiusage (MIT). See FORK_NOTES.md.
+
 # AI Usage 💳
 
 [![PyPI version](https://badge.fury.io/py/aiusage.svg)](https://pypi.org/project/aiusage/)
